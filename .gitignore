@@ -1,0 +1,10 @@
+*.pem
+*.key
+/root/acme_key
+
+acme-autorenew
+*.exe
+*.dll
+
+.vscode/
+.idea/
